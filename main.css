@@ -391,10 +391,9 @@ button.active {
     }
 
     button {
-        /* flex: 1 1 100%; */
         font-size: 0.6rem;
     }
-
+    
     .controls {
         gap: 0.4rem;
     }
