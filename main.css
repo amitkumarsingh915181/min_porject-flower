@@ -351,13 +351,13 @@ button.active {
 @media screen and (max-width: 448px) {
 
     .name {
-     margin: 20px 10px;
-       text-align:left;
+        margin: 20px 10px;
+        text-align: left;
     }
- 
+
     .text-highlight {
         font-size: 1.9rem;
-         text-align:left;
+        text-align: left;
     }
 
     .text-line {
@@ -365,13 +365,18 @@ button.active {
     }
 
     button {
-        flex: 1 1 100%;
-        /* stack buttons */
+        /* flex: 1 1 0%; */
         font-size: 0.75rem;
+    }
+
+    .name {
+        top: 50%;
+
     }
 
     .controls {
         gap: 0.5rem;
+        bottom: 15%;
     }
 }
 
@@ -386,9 +391,8 @@ button.active {
     }
 
     button {
-        flex: 1 1 100%;
-        /* stack buttons */
-        font-size: 0.7rem;
+        /* flex: 1 1 100%; */
+        font-size: 0.6rem;
     }
 
     .controls {
