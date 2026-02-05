@@ -378,15 +378,15 @@ button.active {
 @media screen and (max-width: 364px) {
 
     .text-highlight {
-        font-size: 1.5rem;
+        font-size: 1.7rem;
     }
 
     .text-line {
-        font-size: 0.9rem;
+        font-size: 0.8rem;
     }
 
     button {
-        flex: 1 1 80%;
+        flex: 1 1 100%;
         /* stack buttons */
         font-size: 0.7rem;
     }
